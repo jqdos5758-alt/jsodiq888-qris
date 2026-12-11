@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1e1e1e"/>
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#4ec9b0" stroke-width="16"/>
+  <text x="256" y="240" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="88" fill="#4ec9b0">&gt;_888</text>
+  <text x="256" y="340" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="56" fill="#d4d4d4">QRIS</text>
+</svg>
